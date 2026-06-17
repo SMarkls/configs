@@ -22,6 +22,7 @@
     "modules-right": [
         "tray",
         "hyprland/language",
+        "bluetooth",
         "custom/separator-tray",
         "pulseaudio",
         "custom/pipewire",
@@ -108,6 +109,10 @@
         "format-icons": [""]
     },
 
+    "bluetooth": {
+      "format": "bl",
+      "on-click": "blueman-manager"
+    },
     "clock": {
         "format": "{:%H:%M}",
         "format-alt": "{:%d.%m.%Y %H:%M}",
